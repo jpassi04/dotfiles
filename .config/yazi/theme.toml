@@ -1,0 +1,39 @@
+# ==========================================
+#  Julian's Custom Nord Yazi Theme
+# ==========================================
+
+[flavor]
+dark  = "nord"
+light = "nord"
+
+# --- Monochromatic UI Overrides ---
+[manager]
+# Border of the active pane (Nord 9 - Calm Ice Blue)
+border_active   = { fg = "#81a1c1" } 
+# Border of inactive panes (Nord 1 - Polar Night Slate)
+border_inactive = { fg = "#3b4252" } 
+
+# Selected/hovered files (Slate Gray highlights with clean white text)
+current_char    = { fg = "#d8dee9", bg = "#4c566a", bold = true }
+hovered         = { fg = "#eceff4", bg = "#434c5e", bold = true }
+
+[status]
+# High-contrast navigation mode bar
+normal_main     = { fg = "#2e3440", bg = "#81a1c1", bold = true }
+normal_alt      = { fg = "#81a1c1", bg = "#3b4252" }
+
+# --- Custom Muted Directory Icon Colors ---
+[icon]
+prepend_dirs = [
+    # Mute standard directories to a soft, slate-gray (Nord 3 - #4c566a)
+    { name = "Downloads", text = "", fg = "#4c566a" },
+    { name = "Pictures",  text = "", fg = "#4c566a" },
+    { name = "Desktop",   text = "", fg = "#4c566a" },
+    { name = "Documents", text = "", fg = "#4c566a" },
+    { name = "Music",     text = "", fg = "#4c566a" },
+    { name = "Videos",    text = "", fg = "#4c566a" },
+    
+    # Optional: Keep configuration folders in a very subtle frost tint (Nord 7)
+    { name = ".config",   text = "", fg = "#8fbcbb" },
+    { name = ".git",      text = "", fg = "#8fbcbb" }
+]
